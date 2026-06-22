@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Collaboration software for software, collaboration & work management</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230052cc' d='M7.12 11.084a.683.683 0 00-1.16.126L.075 22.974a.703.703 0 00.63 1.018h8.19a.678.678 0 00.63-.39c1.767-3.65.696-9.203-2.406-12.52zM11.434.386a15.515 15.515 0 00-.906 15.317l3.95 7.9a.703.703 0 00.628.388h8.19a.703.703 0 00.63-1.017L12.63.38a.664.664 0 00-1.196.006z'/%3E%3C/svg%3E">
+ 
+  <meta name="description" content="Atlassian clone .">
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+ 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <!-- navigation bar -->
+     
+  <nav class="navbar navbar-expand-lg main-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <!-- brand logo -->
+      <a class="navbar-brand" href="#" id="nav-logo">
+        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <title>Atlassian</title>
+          <path d="M7.12 11.084a.683.683 0 00-1.16.126L.075 22.974a.703.703 0 00.63 1.018h8.19a.678.678 0 00.63-.39c1.767-3.65.696-9.203-2.406-12.52zM11.434.386a15.515 15.515 0 00-.906 15.317l3.95 7.9a.703.703 0 00.628.388h8.19a.703.703 0 00.63-1.017L12.63.38a.664.664 0 00-1.196.006z"/>
+        </svg>
+        ATLASSIAN
+      </a>
+
+      <!-- responsive mobile toggle -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu-collapse" aria-controls="nav-menu-collapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- navbar links -->
+      <div class="collapse navbar-collapse" id="nav-menu-collapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4 gap-2">
+          <!-- products dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" role="button" aria-expanded="false">
+              Products <i class="fas fa-chevron-down ms-1"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#"><i class="fas fa-tasks text-primary me-2"></i>Jira Software</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fas fa-file-alt text-success me-2"></i>Confluence</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fas fa-video text-danger me-2"></i>Loom</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">View all products</a></li>
+            </ul>
+          </li>
+
+          <!-- solutions dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" role="button" aria-expanded="false">
+              Solutions <i class="fas fa-chevron-down ms-1"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Agile Development</a></li>
+              <li><a class="dropdown-item" href="#">IT Service Management</a></li>
+              <li><a class="dropdown-item" href="#">Work Management</a></li>
+            </ul>
+          </li>
+
+          <!-- why atlassian dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" role="button" aria-expanded="false">
+              Why Atlassian? <i class="fas fa-chevron-down ms-1"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Customer Stories</a></li>
+              <li><a class="dropdown-item" href="#">Our Mission</a></li>
+              <li><a class="dropdown-item" href="#">Trust & Security</a></li>
+            </ul>
+          </li>
+
+          <!-- resources dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" role="button" aria-expanded="false">
+              Resources <i class="fas fa-chevron-down ms-1"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Documentation</a></li>
+              <li><a class="dropdown-item" href="#">Atlassian University</a></li>
+              <li><a class="dropdown-item" href="#">Community Forum</a></li>
+            </ul>
+          </li>
+
+          <!-- enterprise link -->
+          <li class="nav-item">
+            <a class="nav-link" href="#">Enterprise</a>
+          </li>
+        </ul>
+
+        <!-- right side nav actions -->
+        <div class="d-flex align-items-center gap-3">
+          <button class="search-btn" aria-label="Search">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="#" class="signin-link text-decoration-none">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <header class="hero-wrapper">
+    <div class="hero-grid-bg"></div>
+    <div class="container text-center">
+      <div class="hero-content">
+        <!-- main title -->
+        <h1 class="hero-title" id="main-headline">
+          Unleash your teams <span class="purple-highlight">and</span> their agents
+        </h1>
+        <!-- description -->
+        <p class="hero-desc">
+          Everyone. Working on the right things. In Jira, teams and AI agents plan, execute, and deliver outcomes together.
+        </p>
+        <!-- ctas -->
+        <div class="d-flex flex-column flex-sm-row justify-content-center align-items-center gap-3 mb-5">
+          <a href="#" class="btn btn-primary-custom" id="primary-cta">Get started with Jira</a>
+          <a href="#" class="btn btn-link-custom" id="secondary-cta">
+            Contact us <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- interactive jira board section -->
+  <section class="board-section-wrapper">
+    <div class="container">
+      <div class="board-outer-container">
+        
+        <!-- board layout -->
+        <div class="board-grid">
+          
+          <!-- column: blocked -->
+          <div class="board-column-new" data-col="blocked">
+            <div class="column-header-new">
+              <span class="column-badge-new badge-blocked">Blocked</span>
+              <div class="column-header-actions">
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="column-cards-new">
+              <!-- card: partner review -->
+              <div class="board-card-new card-highlight-gold" draggable="true">
+                <div class="card-title-new">Partner review of banking portal</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-envelope text-purple me-1"></i>FIN-60</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-info text-white">JD</div>
+                      <div class="avatar-circle-new bg-warning text-dark avatar-rovo-collab">
+                        AM <span class="avatar-rovo-badge"><i class="fas fa-robot"></i></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card: qa banking portal -->
+              <div class="board-card-new" draggable="true">
+                <div class="card-title-new">QA banking portal front-end</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-55</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-success text-white">KB</div>
+                      <div class="avatar-circle-new bg-warning text-dark avatar-rovo-collab">
+                        ML <span class="avatar-rovo-badge"><i class="fas fa-robot"></i></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- column: in progress -->
+          <div class="board-column-new" data-col="inprogress">
+            <div class="column-header-new">
+              <span class="column-badge-new badge-inprogress">In progress</span>
+              <div class="column-header-actions">
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="column-cards-new relative-container">
+              <!-- card: build transaction service -->
+              <div class="board-card-new" draggable="true" id="card-build-service">
+                <div class="card-title-new">Build transaction service</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-envelope text-purple me-1"></i>FIN-80</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-danger text-white">OD</div>
+                      <div class="avatar-circle-new bg-secondary text-white"><i class="fas fa-server"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+             
+
+              <!-- card: document reporting requirements -->
+              <div class="board-card-new" draggable="true" id="card-document-req">
+                <div class="card-title-new">Document reporting requirements</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-70</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-angle-double-up text-danger"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-primary text-white">AM</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card: develop account dashboard -->
+              <div class="board-card-new" draggable="true">
+                <div class="card-title-new">Develop account dashboard</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-65</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-dark text-white">KB</div>
+                      <div class="avatar-circle-new bg-info text-white"><i class="fas fa-database"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card: develop account creation -->
+              <div class="board-card-new" draggable="true">
+                <div class="card-title-new">Develop account creation service</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-50</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-angle-double-down text-success"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-success text-white">ML</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- column: ready for review -->
+          <div class="board-column-new" data-col="ready">
+            <div class="column-header-new">
+              <span class="column-badge-new badge-ready">Ready for review</span>
+              <div class="column-header-actions">
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="column-cards-new">
+              <!-- card: validate ux -->
+              <div class="board-card-new" draggable="true">
+                <div class="card-title-new">Validate transaction UX</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-40</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-warning text-dark">AM</div>
+                      <div class="avatar-circle-new bg-danger text-white">JD</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- column: done -->
+          <div class="board-column-new" data-col="done">
+            <div class="column-header-new">
+              <span class="column-badge-new badge-done">Done</span>
+              <div class="column-header-actions">
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="column-cards-new relative-container">
+              <!-- card: draft rollout strategy -->
+              <div class="board-card-new" draggable="true">
+                <div class="card-title-new">Draft rollout strategy</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-30</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-equals text-warning"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-primary text-white">ML</div>
+                      <div class="avatar-circle-new bg-primary text-white"><i class="fas fa-hexagon-nodes"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card: map chart -->
+              <div class="board-card-new" draggable="true" id="card-map-chart">
+                <div class="card-title-new">Map chart of accounts</div>
+                <div class="card-footer-new">
+                  <div class="card-tag-new"><i class="fas fa-square-check text-primary me-1"></i>FIN-20</div>
+                  <div class="card-right-new">
+                    <span class="priority-symbol"><i class="fas fa-angle-double-up text-danger"></i></span>
+                    <div class="avatar-stack-new">
+                      <div class="avatar-circle-new bg-info text-white">OD</div>
+                      <div class="avatar-circle-new bg-primary text-white"><i class="fas fa-hexagon-nodes"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              
+            </div>
+          </div>
+
+        </div>
+
+        <!-- board play/pause controls -->
+        <div class="board-controls-new">
+          <button class="play-pause-btn" id="btn-simulation" title="Toggle Board Simulation">
+            <i class="fas fa-pause"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- sponsors logos section (exact fixed color) -->
+  <section class="section-sponsors">
+    <div class="container position-relative">
+      <div class="sponsors-marquee-container">
+        <div class="sponsors-track">
+          <!-- slide set 1 -->
+          <div class="sponsors-slide-set">
+            <!-- sprout social -->
+            <div class="sponsor-logo logo-sprout">
+              <span class="sprout-bold">sprout</span><span class="sprout-light">social</span>
+            </div>
+
+            <!-- reddit -->
+            <div class="sponsor-logo logo-reddit">
+              <span class="reddit-text">reddit</span>
+            </div>
+
+            <!-- atlassian williams f1 -->
+            <div class="sponsor-logo logo-williams-racing">
+              <div class="williams-stack">
+                <div class="williams-sponsor">
+                  <svg viewBox="0 0 24 24" width="12" height="12">
+                    <path d="M7.12 11.084a.683.683 0 00-1.16.126L.075 22.974a.703.703 0 00.63 1.018h8.19a.678.678 0 00.63-.39c1.767-3.65.696-9.203-2.406-12.52zM11.434.386a15.515 15.515 0 00-.906 15.317l3.95 7.9a.703.703 0 00.628.388h8.19a.703.703 0 00.63-1.017L12.63.38a.664.664 0 00-1.196.006z" fill="currentColor"/>
+                  </svg>
+                  <span>ATLASSIAN</span>
+                </div>
+                <div class="williams-name">Williams</div>
+                <div class="williams-sub">RACING</div>
+              </div>
+            </div>
+
+            <!-- harper collins -->
+            <div class="sponsor-logo logo-harpercollins">
+              <div class="harper-flame-box">
+                <svg viewBox="0 0 24 24">
+                  <rect x="1" y="3" width="22" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M5 16.5c3-2 7.5-2.5 10.5-1.5M6 18c3.5-1.5 6.5-1.5 9 .5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M12.5 5.5c-.8 0-1.7 1-2.2 2 .5.2 1.2.2 1.6-.2.5-.5.8-1 1.2-1.5c.3.5.7.9 1.1 1.4c.5.5 1.1.4 1.5-.1c-.5-.9-1.4-1.6-2.2-1.6zM12.5 7.5c-1.3 1.2-1.8 2.8-1.5 4.5c.3 1.7 1.5 3 2.5 4.5c.8-1.5 1.5-2.8 1.5-4.5c0-1.7-1.2-3.3-2.5-4.5z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="harper-text">HarperCollins<i>Publishers</i></span>
+            </div>
+
+            <!-- mercedes-benz -->
+            <div class="sponsor-logo logo-mercedes">
+              <svg viewBox="0 0 24 24" width="36" height="36" style="display: inline-block;">
+                <circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M12 1.5 L10.7 11.25 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M12 1.5 L13.3 11.25 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+                <path d="M2.91 17.25 L10.7 11.25 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M2.91 17.25 L12 13.5 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+                <path d="M21.09 17.25 L12 13.5 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M21.09 17.25 L13.3 11.25 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+              </svg>
+            </div>
+
+            <!-- cisco -->
+            <div class="sponsor-logo logo-cisco">
+              <div class="cisco-container">
+                <div class="cisco-bars">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="cisco-text">CISCO</span>
+              </div>
+            </div>
+
+            <!-- procore -->
+            <div class="sponsor-logo logo-procore">
+              <span class="procore-text">PROCORE</span>
+            </div>
+
+            <!-- datasite -->
+            <div class="sponsor-logo logo-datasite">
+              <span class="datasite-symbol">] [</span>
+              <span class="datasite-text">Datasite</span>
+            </div>
+          </div>
+
+          <!-- slide set 2 (duplicated for seamless marquee) -->
+          <div class="sponsors-slide-set" aria-hidden="true">
+            <!-- sprout social -->
+            <div class="sponsor-logo logo-sprout">
+              <span class="sprout-bold">sprout</span><span class="sprout-light">social</span>
+            </div>
+
+            <!-- reddit -->
+            <div class="sponsor-logo logo-reddit">
+              <span class="reddit-text">reddit</span>
+            </div>
+
+            <!-- atlassian williams f1 -->
+            <div class="sponsor-logo logo-williams-racing">
+              <div class="williams-stack">
+                <div class="williams-sponsor">
+                  <svg viewBox="0 0 24 24" width="12" height="12">
+                    <path d="M7.12 11.084a.683.683 0 00-1.16.126L.075 22.974a.703.703 0 00.63 1.018h8.19a.678.678 0 00.63-.39c1.767-3.65.696-9.203-2.406-12.52zM11.434.386a15.515 15.515 0 00-.906 15.317l3.95 7.9a.703.703 0 00.628.388h8.19a.703.703 0 00.63-1.017L12.63.38a.664.664 0 00-1.196.006z" fill="currentColor"/>
+                  </svg>
+                  <span>ATLASSIAN</span>
+                </div>
+                <div class="williams-name">Williams</div>
+                <div class="williams-sub">RACING</div>
+              </div>
+            </div>
+
+            <!-- harper collins -->
+            <div class="sponsor-logo logo-harpercollins">
+              <div class="harper-flame-box">
+                <svg viewBox="0 0 24 24">
+                  <rect x="1" y="3" width="22" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M5 16.5c3-2 7.5-2.5 10.5-1.5M6 18c3.5-1.5 6.5-1.5 9 .5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M12.5 5.5c-.8 0-1.7 1-2.2 2 .5.2 1.2.2 1.6-.2.5-.5.8-1 1.2-1.5c.3.5.7.9 1.1 1.4c.5.5 1.1.4 1.5-.1c-.5-.9-1.4-1.6-2.2-1.6zM12.5 7.5c-1.3 1.2-1.8 2.8-1.5 4.5c.3 1.7 1.5 3 2.5 4.5c.8-1.5 1.5-2.8 1.5-4.5c0-1.7-1.2-3.3-2.5-4.5z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="harper-text">HarperCollins<i>Publishers</i></span>
+            </div>
+
+            <!-- mercedes-benz -->
+            <div class="sponsor-logo logo-mercedes">
+              <svg viewBox="0 0 24 24" width="36" height="36" style="display: inline-block;">
+                <circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M12 1.5 L10.7 11.25 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M12 1.5 L13.3 11.25 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+                <path d="M2.91 17.25 L10.7 11.25 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M2.91 17.25 L12 13.5 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+                <path d="M21.09 17.25 L12 13.5 L12 12 Z" fill="currentColor" fill-opacity="1"/>
+                <path d="M21.09 17.25 L13.3 11.25 L12 12 Z" fill="currentColor" fill-opacity="0.5"/>
+              </svg>
+            </div>
+
+            <!-- cisco -->
+            <div class="sponsor-logo logo-cisco">
+              <div class="cisco-container">
+                <div class="cisco-bars">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="cisco-text">CISCO</span>
+              </div>
+            </div>
+
+            <!-- procore -->
+            <div class="sponsor-logo logo-procore">
+              <span class="procore-text">PROCORE</span>
+            </div>
+
+            <!-- datasite -->
+            <div class="sponsor-logo logo-datasite">
+              <span class="datasite-symbol">] [</span>
+              <span class="datasite-text">Datasite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- sponsors play/pause control button -->
+      <div class="sponsors-controls">
+        <button class="play-pause-btn-sponsors" id="btn-sponsors-play-pause" title="Toggle Sponsors Scrolling">
+          <i class="fas fa-pause"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- teamwork showcase section (tabs layout) -->
+  <section class="section-teamwork-showcase">
+    <div class="container text-center mb-5">
+      <h2 class="showcase-section-title">Transform how your teams work</h2>
+      <p class="showcase-section-subtitle">Discover collections—curated apps and AI agents on a secure, compliant, and reliable platform.</p>
+      
+      <!-- capsule pills menu -->
+      <div class="capsule-tabs-container">
+        <ul class="capsule-tabs">
+          <li class="capsule-tab-item active" data-tab="teamwork">Teamwork</li>
+          <li class="capsule-tab-item" data-tab="strategy">Strategy</li>
+          <li class="capsule-tab-item" data-tab="service">Service</li>
+          <li class="capsule-tab-item" data-tab="software">Software</li>
+          <li class="capsule-tab-item" data-tab="product">Product</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- active tab panes content -->
+    <div class="container bg-white rounded-4 border border-1 border-light-subtle p-lg-5 p-4 shadow-sm position-relative overflow-hidden">
+      
+      <!-- tab pane: teamwork -->
+      <div class="collection-pane active" id="pane-teamwork">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12 text-start">
+            <span class="collection-header-sub"><strong>Teamwork</strong> Collection</span>
+            <h3 class="collection-title">The teamwork platform for the AI era</h3>
+            <p class="collection-desc">Turn scattered tools into a seamless system for AI orchestration, planning, knowledge, and delivering work at scale.</p>
+            
+            <div class="collection-includes-container">
+              <div class="includes-title">INCLUDES</div>
+              <div class="includes-grid">
+                <div class="include-item">
+                  <span class="include-icon icon-jira"><i class="fas fa-tasks"></i></span>
+                  <span class="include-name">Jira</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-confluence"><i class="fas fa-file-alt"></i></span>
+                  <span class="include-name">Confluence</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-loom"><i class="fas fa-video"></i></span>
+                  <span class="include-name">Loom</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-rovo"><i class="fas fa-robot"></i></span>
+                  <span class="include-name">Rovo</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="collection-explore-link">Explore Teamwork Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="col-lg-6 col-12">
+            <div class="collection-graphic-wrapper">
+              <div class="graphic-backdrop bg-skew-blue"></div>
+              <div class="graphic-img-container">
+                <img src="assets/teamwork_collab.png" alt="Teamwork collaboration" class="img-fluid gray-filtered-photo">
+              </div>
+              
+              <!-- floating interactive badges -->
+              <div class="graphic-floating-badge badge-rovo-black" style="top: 30%; left: 10%;">
+                <span class="rovo-rainbow-border"></span>
+                <i class="fas fa-robot me-1"></i> Rovo
+              </div>
+              
+              <div class="graphic-floating-badge badge-blue-progress" style="bottom: 15%; right: 15%;">
+                IN PROGRESS
+              </div>
+              
+              <!-- indicator arrow overlay -->
+              <svg class="graphic-indicator-svg" viewBox="0 0 400 300">
+                <path d="M 50,260 Q 150,270 180,180 T 260,80" fill="none" stroke="black" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow)"/>
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="black"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- tab pane: strategy -->
+      <div class="collection-pane" id="pane-strategy">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12 text-start">
+            <span class="collection-header-sub"><strong>Strategy</strong> Collection</span>
+            <h3 class="collection-title">AI-native strategic portfolio management</h3>
+            <p class="collection-desc">Make strategy actionable at every level, with context-aware insights of your priorities, resources, risks, and funds.</p>
+            
+            <div class="collection-includes-container">
+              <div class="includes-title">INCLUDES</div>
+              <div class="includes-grid">
+                <div class="include-item">
+                  <span class="include-icon icon-focus"><i class="fas fa-bullseye"></i></span>
+                  <span class="include-name">Focus</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-talent"><i class="fas fa-star"></i></span>
+                  <span class="include-name">Talent</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-align"><i class="fas fa-layer-group"></i></span>
+                  <span class="include-name">Align</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-rovo"><i class="fas fa-robot"></i></span>
+                  <span class="include-name">Rovo</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="collection-explore-link">Explore Strategy Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="col-lg-6 col-12">
+            <div class="collection-graphic-wrapper">
+              <div class="graphic-backdrop bg-skew-orange"></div>
+              <div class="graphic-img-container">
+                <img src="assets/strategy_collab.png" alt="Strategy collaboration" class="img-fluid gray-filtered-photo">
+              </div>
+              
+              <!-- floating interactive badges -->
+              <div class="graphic-floating-badge badge-black-ontrack" style="bottom: 30%; left: 8%;">
+                ON TRACK
+              </div>
+              
+              <div class="graphic-floating-badge badge-orange-pointer" style="bottom: 12%; left: 35%;">
+                <span class="pointer-arrow-orange"></span>
+                Matthew
+              </div>
+              
+              <!-- indicator arrow overlay -->
+              <svg class="graphic-indicator-svg" viewBox="0 0 400 300">
+                <path d="M 50,120 C 120,120 180,140 220,190" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- tab pane: service -->
+      <div class="collection-pane" id="pane-service">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12 text-start">
+            <span class="collection-header-sub"><strong>Service</strong> Collection</span>
+            <h3 class="collection-title">Shatter the service quo</h3>
+            <p class="collection-desc">Connect teams to elevate employee and customer experiences, improve service resilience, and deliver value fast.</p>
+            
+            <div class="collection-includes-container">
+              <div class="includes-title">INCLUDES</div>
+              <div class="includes-grid">
+                <div class="include-item">
+                  <span class="include-icon icon-jsm"><i class="fas fa-bolt"></i></span>
+                  <span class="include-name">Jira Service Management</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-csm"><i class="fas fa-headset"></i></span>
+                  <span class="include-name">Customer Service Management</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-assets"><i class="fas fa-network-wired"></i></span>
+                  <span class="include-name">Assets</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-rovo"><i class="fas fa-robot"></i></span>
+                  <span class="include-name">Rovo</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="collection-explore-link">Explore Service Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="col-lg-6 col-12">
+            <div class="collection-graphic-wrapper">
+              <div class="graphic-backdrop bg-skew-yellow"></div>
+              <div class="graphic-img-container">
+                <img src="assets/service_collab.png" alt="Service collaboration" class="img-fluid gray-filtered-photo">
+              </div>
+              
+              <!-- floating interactive badges -->
+              <div class="graphic-floating-badge badge-yellow-requests" style="top: 20%; left: 12%;">
+                <span class="req-circle">4</span> Requests
+              </div>
+              
+              <div class="graphic-floating-badge badge-yellow-resolved" style="bottom: 12%; left: 16%;">
+                <i class="fas fa-check me-1"></i> Resolved
+              </div>
+              
+              <!-- indicator arrow overlay -->
+              <svg class="graphic-indicator-svg" viewBox="0 0 400 300">
+                <path d="M 60,260 A 100 100 0 0 1 50,150" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- tab pane: software -->
+      <div class="collection-pane" id="pane-software">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12 text-start">
+            <span class="collection-header-sub"><strong>Software</strong> Collection</span>
+            <h3 class="collection-title">Deliver high quality software. Fast.</h3>
+            <p class="collection-desc">Measure and improve productivity, quality, and speed with the AI-native SDLC for every software team.</p>
+            
+            <div class="collection-includes-container">
+              <div class="includes-title">INCLUDES</div>
+              <div class="includes-grid">
+                <div class="include-item">
+                  <span class="include-icon icon-rovodev"><i class="fas fa-terminal"></i></span>
+                  <span class="include-name">Rovo Dev</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-dx"><i class="fas fa-chart-line"></i></span>
+                  <span class="include-name">DX</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-pipelines"><i class="fas fa-code-fork"></i></span>
+                  <span class="include-name">Pipelines</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-bitbucket"><i class="fas fa-bitbucket"></i></span>
+                  <span class="include-name">Bitbucket</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="collection-explore-link">Explore Software Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="col-lg-6 col-12">
+            <div class="collection-graphic-wrapper">
+              <div class="graphic-backdrop bg-skew-green"></div>
+              <div class="graphic-img-container">
+                <img src="assets/software_collab.png" alt="Software collaboration" class="img-fluid gray-filtered-photo">
+              </div>
+              
+              <!-- floating interactive badges -->
+              <div class="graphic-floating-badge badge-green-icon" style="top: 25%; left: 10%;">
+                <i class="fas fa-layer-group"></i>
+              </div>
+              
+              <div class="graphic-floating-badge badge-green-launched" style="top: 30%; right: 10%;">
+                <i class="fas fa-check me-1"></i> LAUNCHED
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- tab pane: product -->
+      <div class="collection-pane" id="pane-product">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12 text-start">
+            <span class="collection-header-sub"><strong>Product</strong> Collection</span>
+            <h3 class="collection-title">Better product decisions in the age of AI</h3>
+            <p class="collection-desc">Bring together customer insights, product prioritization, and delivery into one place so you can build with confidence.</p>
+            
+            <div class="collection-includes-container">
+              <div class="includes-title">INCLUDES</div>
+              <div class="includes-grid">
+                <div class="include-item">
+                  <span class="include-icon icon-jpd"><i class="fas fa-compass"></i></span>
+                  <span class="include-name">Jira Product Discovery</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-feedback"><i class="fas fa-comments"></i></span>
+                  <span class="include-name">Feedback</span>
+                </div>
+                <div class="include-item">
+                  <span class="include-icon icon-rovo"><i class="fas fa-robot"></i></span>
+                  <span class="include-name">Rovo</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="collection-explore-link">Explore Product Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="col-lg-6 col-12">
+            <div class="collection-graphic-wrapper">
+              <div class="graphic-backdrop bg-skew-purple"></div>
+              <div class="graphic-img-container">
+                <img src="assets/product_collab.png" alt="Product collaboration" class="img-fluid gray-filtered-photo">
+              </div>
+              
+              <!-- floating interactive badges -->
+              <div class="graphic-floating-badge badge-purple-target" style="bottom: 20%; left: 8%;">
+                <i class="fas fa-crosshairs"></i>
+              </div>
+              
+              <div class="graphic-floating-badge badge-black-impact" style="bottom: 25%; right: 10%;">
+                <i>fx</i> Impact Score
+              </div>
+              
+              <!-- chart line overlay -->
+              <svg class="graphic-indicator-svg" viewBox="0 0 400 300">
+                <path d="M 80,270 Q 160,250 200,230 T 300,180" fill="none" stroke="black" stroke-width="2" marker-start="url(#dot)"/>
+                <defs>
+                  <marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6">
+                    <circle cx="5" cy="5" r="3" fill="black"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ai innovations section -->
+  <section class="section-ai-innovations py-5 bg-white">
+    <div class="container">
+      <div class="section-header text-start mb-5 animate-on-scroll">
+        <h2 class="innovations-title">Fueled by Atlassian’s latest AI innovations</h2>
+        <p class="innovations-subtitle">Discover best practices for building unstoppable teams with AI.</p>
+      </div>
+
+      <div class="innovations-carousel-container">
+        <div class="innovations-track">
+          <!-- card 1: video -->
+          <div class="innovation-card">
+            <div class="card-visual visual-rovo">
+              <div class="rovo-left-bg">
+                <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="network-svg">
+                  <circle cx="20" cy="25" r="4" fill="#ffffff" opacity="0.9" />
+                  <circle cx="50" cy="15" r="4" fill="#ffffff" opacity="0.9" />
+                  <circle cx="35" cy="50" r="4" fill="#ffffff" opacity="0.9" />
+                  <circle cx="75" cy="40" r="4" fill="#ffffff" opacity="0.9" />
+                  <circle cx="55" cy="75" r="4" fill="#ffffff" opacity="0.9" />
+                  <circle cx="20" cy="80" r="4" fill="#ffffff" opacity="0.9" />
+                  <line x1="20" y1="25" x2="50" y2="15" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="20" y1="25" x2="35" y2="50" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="50" y1="15" x2="35" y2="50" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="35" y1="50" x2="75" y2="40" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="35" y1="50" x2="55" y2="75" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="20" y1="80" x2="35" y2="50" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                  <line x1="20" y1="80" x2="55" y2="75" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                </svg>
+              </div>
+              <div class="rovo-logo-container">
+                <div class="rovo-logo-squircle">
+                  <svg viewBox="0 0 100 100" class="rovo-rainbow-icon-svg" style="width: 40px; height: 40px;">
+                    <path d="M50 20 L76 35 L76 65 L50 80 L24 65 L24 35 Z" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke="url(#rovo-rainbow-grad)"/>
+                    <defs>
+                      <linearGradient id="rovo-rainbow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#FFAB00" />
+                        <stop offset="33%" stop-color="#FF5630" />
+                        <stop offset="66%" stop-color="#9747FF" />
+                        <stop offset="100%" stop-color="#0065FF" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+              </div>
+              <div class="rovo-rays">
+                <svg viewBox="0 0 40 40" class="rays-svg">
+                  <path d="M10 30 Q15 20 25 15" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                  <path d="M18 35 Q25 28 32 28" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                  <path d="M5 22 Q12 12 25 8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body-solid bg-olive-green">
+              <span class="card-badge badge-dark-green">VIDEO</span>
+              <h4 class="card-title">Rovo at work: How context and agents move work forward</h4>
+              <a href="#" class="card-link">Watch now →</a>
+            </div>
+          </div>
+
+          <!-- card 2: report -->
+          <div class="innovation-card">
+            <div class="card-visual visual-state-of-teams">
+              <div class="selection-box-container">
+                <div class="selection-text">The State<br>of Teams</div>
+                <span class="selection-handle tl"></span>
+                <span class="selection-handle tr"></span>
+                <span class="selection-handle bl"></span>
+                <span class="selection-handle br"></span>
+                <svg class="selection-cursor" viewBox="0 0 24 24" width="16" height="16">
+                  <path d="M4 4l16 8-7 2-3 7z" fill="#ffffff" stroke="#121416" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="teams-avatars">
+                <div class="avatar-item"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=50&h=50&fit=crop" alt="User 1"></div>
+                <div class="avatar-item"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="User 2"></div>
+                <div class="avatar-item"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop" alt="User 3"></div>
+              </div>
+            </div>
+            <div class="card-body-solid bg-terracotta">
+              <span class="card-badge badge-dark-orange">REPORT</span>
+              <h4 class="card-title">How top teams avoid the AI fragmentation tax: State of Teams 2026 Report</h4>
+              <a href="#" class="card-link">Read report →</a>
+            </div>
+          </div>
+
+          <!-- card 3: ebook -->
+          <div class="innovation-card">
+            <div class="card-visual visual-ebook">
+              <svg viewBox="0 0 200 150" class="ebook-svg">
+                <polygon points="130,40 165,55 165,95 130,110 95,95 95,55" fill="#C39BF7" opacity="0.6" />
+                <line x1="130" y1="40" x2="130" y2="110" stroke="#70389C" stroke-width="1" opacity="0.5" />
+                <polygon points="95,55 130,75 165,55" fill="none" stroke="#70389C" stroke-width="1" opacity="0.5" />
+                <line x1="40" y1="90" x2="95" y2="75" stroke="#70389C" stroke-width="2" stroke-dasharray="3 3" />
+                <line x1="95" y1="75" x2="140" y2="55" stroke="#70389C" stroke-width="2" />
+                <line x1="140" y1="55" x2="160" y2="105" stroke="#70389C" stroke-width="2" stroke-dasharray="3 3" />
+                <circle cx="40" cy="90" r="5" fill="#70389C" />
+                <circle cx="95" cy="75" r="5" fill="#70389C" />
+                <circle cx="140" cy="55" r="5" fill="#70389C" />
+                <circle cx="160" cy="105" r="5" fill="#70389C" />
+                <rect x="35" y="85" width="45" height="8" rx="2" transform="rotate(-35 35 85)" fill="#333333" />
+                <rect x="75" y="85" width="6" height="8" transform="rotate(-35 35 85)" fill="#CCCCCC" />
+                <circle cx="115" cy="65" r="26" fill="none" stroke="#666666" stroke-width="5" />
+                <circle cx="115" cy="65" r="23" fill="none" stroke="#999999" stroke-width="1.5" />
+                <path d="M100 53 A 22 22 0 0 1 130 50" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-body-solid bg-deep-violet">
+              <span class="card-badge badge-dark-purple">EBOOK</span>
+              <h4 class="card-title">Inside the agentic enterprise: How Atlassian customers are transforming work right now</h4>
+              <a href="#" class="card-link">Read now →</a>
+            </div>
+          </div>
+
+          <!-- card 4: event -->
+          <div class="innovation-card">
+            <div class="card-visual">
+              <img src="assets/speaker_team26.png" alt="Team 26 Speaker">
+            </div>
+            <div class="card-body-solid bg-brand-blue">
+              <span class="card-badge badge-dark-blue">EVENT</span>
+              <div class="card-meta">
+                <span class="meta-item">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" class="me-1">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                  May 6-7
+                </span>
+                <span class="meta-item">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" class="me-1">
+                    <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Anaheim, CA
+                </span>
+              </div>
+              <h4 class="card-title">Catch the latest from Team '26</h4>
+              <a href="#" class="card-link">Watch now →</a>
+            </div>
+          </div>
+
+          <!-- card 5: announcement -->
+          <div class="innovation-card">
+            <div class="card-visual">
+              <img src="assets/thinking_announcement.png" alt="Inside Atlassian AI thinking">
+            </div>
+            <div class="card-body-solid bg-olive-green">
+              <span class="card-badge badge-dark-green">ANNOUNCEMENT</span>
+              <h4 class="card-title">Inside Atlassian: AI thinking and product news</h4>
+              <a href="#" class="card-link">Read now →</a>
+            </div>
+          </div>
+
+          <!-- card 6: podcast -->
+          <div class="innovation-card">
+            <div class="card-visual visual-podcast">
+              <svg viewBox="0 0 200 150" class="podcast-svg">
+                <g opacity="0.8">
+                  <rect x="110" y="25" width="70" height="70" fill="#FFC400" opacity="0.3" rx="4" />
+                  <path d="M110 25 L180 25 M110 42.5 L180 42.5 M110 60 L180 60 M110 77.5 L180 77.5 M110 95 L180 95" stroke="#FFAB00" stroke-width="0.75" />
+                  <path d="M110 25 L110 95 M127.5 25 L127.5 95 M145 25 L145 95 M162.5 25 L162.5 95 M180 25 L180 95" stroke="#FFAB00" stroke-width="0.75" />
+                </g>
+                <path d="M110 60 Q120 25 130 60 T150 80 T170 40 T180 60" fill="none" stroke="#101214" stroke-width="2.5" stroke-linecap="round" />
+                <rect x="50" y="100" width="6" height="30" fill="#B3BAC5" />
+                <ellipse cx="53" cy="130" rx="20" ry="6" fill="#7A869A" />
+                <ellipse cx="53" cy="130" rx="15" ry="4" fill="#B3BAC5" />
+                <circle cx="53" cy="75" r="24" fill="none" stroke="#7A869A" stroke-width="2.5" />
+                <rect x="49" y="91" width="8" height="12" fill="#7A869A" rx="1" />
+                <rect x="42" y="50" width="22" height="40" rx="11" fill="#FFFFFF" stroke="#333333" stroke-width="2" />
+                <path d="M42 61 L64 61 Z" stroke="#333333" stroke-width="2" />
+                <path d="M42 53 A 11 11 0 0 1 64 53" fill="none" stroke="#333333" stroke-width="1.5" />
+                <path d="M48 43 L48 61 M53 40 L53 61 M58 43 L58 61" stroke="#666666" stroke-width="1" />
+                <path d="M42 45 L64 45 M42 50 L64 50 M42 55 L64 55" stroke="#666666" stroke-width="1" />
+                <rect x="41" y="61" width="24" height="6" fill="#B3BAC5" stroke="#333333" stroke-width="1.5" />
+              </svg>
+            </div>
+            <div class="card-body-solid bg-brand-blue">
+              <span class="card-badge badge-dark-blue">PODCAST</span>
+              <h4 class="card-title">Mike Cannon-Brookes on 20VC: SaaS in the AI era</h4>
+              <a href="#" class="card-link">Watch now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- arrow controls below the cards container -->
+      <div class="innovations-controls-wrapper">
+        <div class="innovations-controls">
+          <button class="control-btn prev-btn disabled" id="innovations-prev" aria-label="Previous page">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <button class="control-btn next-btn active" id="innovations-next" aria-label="Next page">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- built for how real teams work section -->
+  <section class="section-platform-real-teams py-5 bg-white">
+    <div class="container py-lg-5 py-4">
+      <!-- section header -->
+      <div class="row mb-5 text-start">
+        <div class="col-lg-8 col-12">
+          <h2 class="platform-title mb-3">Built for how real teams work</h2>
+          <p class="platform-subtitle mb-4">The Atlassian platform is secure, compliant, and reliable by design.</p>
+          <a href="#" class="btn-platform-explore">
+            Explore our platform <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- three columns grid -->
+      <div class="row g-4 text-start">
+        <!-- secure by design -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="platform-feature-card">
+            <div class="platform-feature-icon mb-4">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1868DB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <!-- main sparkle -->
+                <path d="M12 3c0 4 1 5 5 5-4 0-5 1-5 5 0-4-1-5-5-5 4 0 5-1 5-5z" />
+                <!-- top left sparkle -->
+                <path d="M5 4c0 1.5.5 2 2 2-1.5 0-2 .5-2 2 0-1.5-.5-2-2-2 1.5 0 2-.5 2-2z" />
+                <!-- bottom left sparkle -->
+                <path d="M8 16c0 1.5.5 2 2 2-1.5 0-2 .5-2 2 0-1.5-.5-2-2-2 1.5 0 2-.5 2-2z" />
+              </svg>
+            </div>
+            <h3 class="platform-feature-title mb-3">Secure by design</h3>
+            <p class="platform-feature-desc mb-3">Engineered to protect your business with security designed for how teams collaborate.</p>
+            <a href="#" class="platform-feature-link">Explore trust <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- compliant across the globe -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="platform-feature-card">
+            <div class="platform-feature-icon mb-4">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#9747FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 11 11 13 15 9" />
+              </svg>
+            </div>
+            <h3 class="platform-feature-title mb-3">Compliant across the globe</h3>
+            <p class="platform-feature-desc mb-3">Designed to support evolving standards and regulatory requirements so you can meet obligations without slowing teams down.</p>
+            <a href="#" class="platform-feature-link">Explore compliance <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <!-- reliable at scale -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="platform-feature-card">
+            <div class="platform-feature-icon mb-4">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#22A06B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="8" x2="20" y2="8" />
+                <circle cx="8" cy="8" r="3.5" fill="#ffffff" stroke="#22A06B" stroke-width="2" />
+                <line x1="4" y1="16" x2="20" y2="16" />
+                <circle cx="16" cy="16" r="3.5" fill="#ffffff" stroke="#22A06B" stroke-width="2" />
+              </svg>
+            </div>
+            <h3 class="platform-feature-title mb-3">Reliable at scale</h3>
+            <p class="platform-feature-desc mb-3">Scale to match your most complex structures, processes, and teams, with reliability baked into every layer.</p>
+            <a href="#" class="platform-feature-link">Explore our infrastructure <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- customer success stories section (slider) -->
+  <section class="section-customer-stories py-5 bg-white">
+    <div class="container py-4">
+      <!-- section header -->
+      <div class="row mb-5 text-start">
+        <div class="col-lg-8 col-12">
+          <h2 class="stories-title mb-3">350K+ unstoppable teams harness the power of AI</h2>
+          <p class="stories-subtitle mb-4">Discover how the teams of the future ship faster and deliver measurable outcomes.</p>
+          <a href="#" class="btn-stories-explore">
+            Read all stories <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- slider track container -->
+      <div class="stories-carousel-container">
+        <div class="stories-track">
+          <!-- card 1: mercedes-benz -->
+          <div class="customer-card bg-light-blue">
+            <div class="customer-logo mb-4">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#101214" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="2" x2="12" y2="12" />
+                <line x1="12" y1="12" x2="3.3" y2="17" />
+                <line x1="12" y1="12" x2="20.7" y2="17" />
+              </svg>
+            </div>
+            <div class="customer-metric text-dark mb-3">85%</div>
+            <p class="customer-text text-muted mb-4">of wasted engineering time redirected toward critical innovation</p>
+            <a href="#" class="customer-link link-dark">Read the story →</a>
+          </div>
+
+          <!-- card 2: cisco -->
+          <div class="customer-card bg-purple">
+            <div class="customer-logo mb-4">
+              <div class="cisco-logo-wrapper" style="display: inline-flex; flex-direction: column; align-items: center; scale: 0.85; margin-left: -5px;">
+                <div class="cisco-bars-white" style="display: flex; align-items: flex-end; gap: 2px; height: 12px; margin-bottom: 2px;">
+                  <span style="width: 2px; height: 4px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 6px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 9px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 11px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 14px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 11px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 9px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 6px; background-color: #ffffff;"></span>
+                  <span style="width: 2px; height: 4px; background-color: #ffffff;"></span>
+                </div>
+                <span style="font-weight: 800; font-size: 10px; letter-spacing: 0.5px; color: #ffffff;">CISCO</span>
+              </div>
+            </div>
+            <div class="customer-metric text-white mb-3">40x</div>
+            <p class="customer-text text-white-50 mb-4">acceleration in reporting with Rovo agents</p>
+            <a href="#" class="customer-link link-white">Read the story →</a>
+          </div>
+
+          <!-- card 3: reddit -->
+          <div class="customer-card bg-light-yellow">
+            <div class="customer-logo mb-4">
+              <span style="font-weight: 800; font-size: 20px; color: #101214; letter-spacing: -0.5px;">reddit</span>
+            </div>
+            <div class="customer-metric text-dark mb-3">100+</div>
+            <p class="customer-text text-muted mb-4">hours saved per week by eliminating repetitive support questions</p>
+            <a href="#" class="customer-link link-dark">Read the story →</a>
+          </div>
+
+          <!-- card 4: procore -->
+          <div class="customer-card bg-olive-green">
+            <div class="customer-logo mb-4">
+              <span style="font-weight: 800; font-size: 18px; color: #ffffff; letter-spacing: 0.8px;">PROCORE</span>
+            </div>
+            <div class="customer-metric text-white mb-3">75%</div>
+            <p class="customer-text text-white-50 mb-4">reduction in time spent writing quarterly roadmaps</p>
+            <a href="#" class="customer-link link-white">Read the story →</a>
+          </div>
+
+          <!-- card 5: sprout social -->
+          <div class="customer-card bg-light-green">
+            <div class="customer-logo mb-4">
+              <span style="color: #101214; font-size: 18px; letter-spacing: -0.5px;"><strong style="font-weight: 800;">sprout</strong>social</span>
+            </div>
+            <div class="customer-metric text-dark mb-3">360+</div>
+            <p class="customer-text text-muted mb-4">hours of work saved every year onboarding new hires.</p>
+            <a href="#" class="customer-link link-dark">Read the story →</a>
+          </div>
+
+          <!-- card 6: datasite -->
+          <div class="customer-card bg-lilac">
+            <div class="customer-logo mb-4">
+              <div style="display: inline-flex; align-items: center; gap: 4px; color: #101214;">
+                <span style="font-weight: 800; font-size: 18px;">] [</span>
+                <span style="font-weight: 700; font-size: 20px; letter-spacing: -0.2px;">Datasite</span>
+              </div>
+            </div>
+            <div class="customer-metric text-dark mb-3">500k+</div>
+            <p class="customer-text text-muted mb-4">in time and 4,000+ meetings reclaimed in 5 months</p>
+            <a href="#" class="customer-link link-dark">Read the story →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- arrow controls below the cards container -->
+      <div class="stories-controls-wrapper">
+        <div class="stories-controls">
+          <button class="control-btn prev-btn disabled" id="stories-prev" aria-label="Previous page">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <button class="control-btn next-btn active" id="stories-next" aria-label="Next page">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- cta section (power up your teams today) -->
+  <section class="section-cta-powerup">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-12">
+          <h2 class="cta-title mb-3">Power up your teams<br>today</h2>
+          <p class="cta-subtitle mb-4">Join millions unleashing the power of teamwork.</p>
+          <a href="#" class="btn-cta-start">Get started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer section -->
+  <footer class="footer-area">
+    <div class="container">
+      <!-- gray card wrapper -->
+      <div class="footer-card">
+        <div class="row g-4">
+          <!-- logo & company column -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="footer-logo mb-4">
+              <!-- atlassian logo symbol in blue -->
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.63.38a.664.664 0 00-1.196.006L.075 22.974a.703.703 0 00.63 1.018h8.19a.678.678 0 00.63-.39c1.767-3.65.696-9.203-2.406-12.52L11.434.386a15.515 15.515 0 00-.906 15.317l3.95 7.9a.703.703 0 00.628.388h8.19a.703.703 0 00.63-1.017L12.63.38z" fill="#0052CC"/>
+              </svg>
+            </div>
+            <ul class="footer-links-bold">
+              <li><a href="#">Company</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Blogs</a></li>
+              <li><a href="#">Investor Relations</a></li>
+              <li><a href="#">Atlassian Foundation</a></li>
+              <li><a href="#">Press kit</a></li>
+              <li><a href="#">Contact us</a></li>
+            </ul>
+          </div>
+
+          <!-- products column -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h4 class="footer-sec-heading">PRODUCTS</h4>
+            <ul class="footer-sec-links">
+              <li><a href="#">Rovo</a></li>
+              <li><a href="#">Jira</a></li>
+              <li><a href="#">Jira Align</a></li>
+              <li><a href="#">Jira Service Management</a></li>
+              <li><a href="#">Confluence</a></li>
+              <li><a href="#">Loom</a></li>
+              <li><a href="#">Trello</a></li>
+              <li><a href="#">Bitbucket</a></li>
+              <li class="mt-3"><a href="#" class="link-arrow">See all products →</a></li>
+            </ul>
+          </div>
+
+          <!-- resources column -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h4 class="footer-sec-heading">RESOURCES</h4>
+            <ul class="footer-sec-links">
+              <li><a href="#">Technical support</a></li>
+              <li><a href="#">Purchasing & licensing</a></li>
+              <li><a href="#">Atlassian Community</a></li>
+              <li><a href="#">Knowledge base</a></li>
+              <li><a href="#">Marketplace</a></li>
+              <li><a href="#">My account</a></li>
+              <li class="mt-3"><a href="#" class="link-arrow">Create support ticket →</a></li>
+            </ul>
+          </div>
+
+          <!-- learn column -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <h4 class="footer-sec-heading">LEARN</h4>
+            <ul class="footer-sec-links">
+              <li><a href="#">Partners</a></li>
+              <li><a href="#">Training & certification</a></li>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Developer resources</a></li>
+              <li><a href="#">Enterprise services</a></li>
+              <li class="mt-3"><a href="#" class="link-arrow">See all resources →</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- footer bottom bar -->
+      <div class="footer-bottom-new">
+        <div class="footer-bottom-left">
+          Copyright © 2026 Atlassian
+        </div>
+        <div class="footer-bottom-right">
+          <a href="#" class="bottom-link">Privacy policy</a>
+          <a href="#" class="bottom-link">Terms</a>
+          <a href="#" class="bottom-link">Impressum</a>
+          <div class="language-selector">
+            <i class="fas fa-globe me-1"></i> English <span class="arrow-down">▼</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jquery cdn -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- bootstrap 5 bundle js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- custom js -->
+  <script src="js/main.js"></script>
+
+  <!-- floating recaptcha badge -->
+  <div class="recaptcha-floating-badge" id="recaptcha-floating">
+    <div class="recaptcha-logo-box">
+      <svg viewBox="18 8 114 114" width="28" height="28" style="display: block;">
+        <path d="m117 62.063c-2e-3 -0.60232-0.0159-1.2014-0.0429-1.7976v-33.991l-9.3971 9.3971c-7.691-9.4141-19.391-15.427-32.496-15.427-13.638 0-25.754 6.5097-33.413 16.591l15.403 15.565c1.5095-2.7917 3.6539-5.1895 6.2395-7.0005 2.6891-2.0985 6.4993-3.8143 11.77-3.8143 0.63674 0 1.1282 0.0744 1.4893 0.21458 6.5304 0.51543 12.191 4.1194 15.524 9.3503l-10.903 10.903c13.81-0.0542 29.411-0.086 35.825 7e-3" fill="#1c3aa9"/>
+        <path d="m74.819 20.246c-0.60232 2e-3 -1.2014 0.0159-1.7976 0.0429h-33.991l9.3971 9.3971c-9.4141 7.691-15.427 19.391-15.427 32.496 0 13.638 6.5098 25.754 16.591 33.413l15.565-15.403c-2.7917-1.5095-5.1895-3.6539-7.0005-6.2395-2.0984-2.6891-3.8143-6.4993-3.8143-11.77 0-0.63674 0.0744-1.1282 0.21458-1.4893 0.51543-6.5304 4.1194-12.191 9.3503-15.524l10.903 10.903c-0.0542-13.81-0.0861-29.411 7e-3 -35.825" fill="#4285f4"/>
+        <path d="m33.002 62.181c2e-3 0.60232 0.0159 1.2014 0.0429 1.7976v33.991l9.3971-9.3971c7.691 9.4141 19.391 15.427 32.496 15.427 13.638 0 25.754-6.5097 33.413-16.591l-15.403-15.565c-1.5095 2.7917-3.6539 5.1895-6.2395 7.0005-2.6891 2.0985-6.4993 3.8143-11.77 3.8143-0.63674 0-1.1282-0.0744-1.4893-0.21458-6.5304-0.51543-12.191-4.1194-15.524-9.3503l10.903-10.903c-13.81 0.0542-29.411 0.086-35.825-7e-3" fill="#ababab"/>
+      </svg>
+    </div>
+    <div class="recaptcha-text-banner">
+      protected by reCAPTCHA
+    </div>
+  </div>
+</body>
+</html>
